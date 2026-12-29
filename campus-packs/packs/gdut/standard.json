@@ -28,6 +28,14 @@
       "required": true,
       "default": "https://jxfw.gdut.edu.cn",
       "group": "教务设置"
+    },
+    {
+      "key": "weeks",
+      "label": "总周数",
+      "kind": "text",
+      "required": false,
+      "default": "20",
+      "group": "教务设置"
     }
   ],
   "defs": {
@@ -186,6 +194,7 @@
       },
       "once": true,
       "probe": false,
+      "totalWeeks": "let n = trim(str(weeks)); len(regexFirst(n, '^[0-9]{1,2}$', 0)) > 0 && int(n) > 0 ? min(max(int(n), 1), 30) : 20",
       "check": "httpStatus == 200 && contains(body, '学生个人学期课表') && !contains(body, '统一认证中心登录')",
       "message": "contains(body, '统一认证中心登录') ? '登录状态已失效，请重新同步' : ''",
       "error": "无法读取学期课表页面，请稍后重试",
