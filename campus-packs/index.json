@@ -1424,7 +1424,7 @@
       "id": "gdut",
       "name": "广东工业大学教务",
       "description": "广东工业大学教学管理系统（jxfw.gdut.edu.cn）：使用统一身份认证学号密码自动登录，一次请求同步整学期课表（含开学日期与作息时间），支持成绩查询与考试安排。",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "maintainer": "社区贡献者",
       "category": "school",
       "capabilities": [
